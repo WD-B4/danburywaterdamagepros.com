@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. Intentionally empty: every URL ends in a trailing slash and Pages serves folder/index.html directly.
+# Format if needed later: /old-path/ /new-path/ 301
